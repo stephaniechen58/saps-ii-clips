@@ -42,7 +42,7 @@
 
 (reset)
 (run)
-(export-results "results_zero.csv")
+(export-results "../data/results_zero.csv")
 
 ;; ========================================
 ;; Mean imputation
@@ -59,7 +59,7 @@
 ;; Reset clears previous patient facts and scores
 (reset)
 (run)
-(export-results "results_mean.csv")
+(export-results "../data/results_mean.csv")
 
 ;; ========================================
 ;; Mean imputation, PaO2/FiO2 not imputed
@@ -70,7 +70,7 @@
 (load "patients_mean_labs.clp")
 (reset)
 (run)
-(export-results "results_mean_labs.csv")
+(export-results "../data/results_mean_labs.csv")
 
 ;; ========================================
 ;; Worst-case imputation
@@ -81,7 +81,7 @@
 (load "patients_worst.clp")
 (reset)
 (run)
-(export-results "results_worst.csv")
+(export-results "../data/results_worst.csv")
 
 ;; ========================================
 ;; Worst-case imputation, PaO2/FiO2 not imputed
@@ -92,6 +92,6 @@
 (load "patients_worst_labs.clp")
 (reset)
 (run)
-(export-results "results_worst_labs.csv")
+(export-results "../data/results_worst_labs.csv")
 
 (printout t crlf "All experiments completed." crlf)
